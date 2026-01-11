@@ -1,0 +1,24 @@
+h1 {
+  color: yellow;
+}
+
+h1:hover {
+  color: yellowgreen;
+}
+
+figure {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 500px;
+  height: 500px;
+  border: 5px dotted black;
+}
+
+figure img {
+  width: inherit;
+}
+
+figcaption {
+  font-style: italic;
+}
